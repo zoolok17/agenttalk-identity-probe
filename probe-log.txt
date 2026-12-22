@@ -1,1 +1,2 @@
 tests 1-9: change by the agents account
+test 6: a commit pushed after the approval
